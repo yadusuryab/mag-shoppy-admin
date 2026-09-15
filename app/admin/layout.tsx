@@ -1,4 +1,5 @@
 // app/admin/layout.tsx
+import { AdminNav } from '@/components/admin/nav'
 import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
 
@@ -39,6 +40,7 @@ export default async function AdminLayout({
       <div className="flex">
         <main className="flex-1 ">
           <div className=" mx-auto">
+            <AdminNav />
             {children}
           </div>
         </main>

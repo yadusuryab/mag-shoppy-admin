@@ -442,17 +442,15 @@ export default function ProductsPage() {
         <div className="flex items-center gap-3">
           <div>
             <h1 className="text-4xl text-secondary font-bold tracking-tighter">
-              Footex
+              mag.shoppy
             </h1>
-            <p className="text-xs md:text-sm text-gray-50 bg-secondary px-2 p-1 rounded tracking-tight font-semibold">
-              Manage Products
-            </p>
+          
           </div>
           
         </div>
 
          <div>
-            <Link href="/admin/products/new" className="flex items-center gap-2 bg-secondary text-white px-3 py-1 rounded-full text-xs md:text-sm font-semibold hover:bg-secondary/90 transition">
+            <Link href="/admin/products/new" className="flex items-center gap-2 bg-secondary  px-3 py-1 rounded-full text-xs md:text-sm font-semibold hover:bg-secondary/90 transition">
               <Plus className="h-4 w-4" />  Add Shoe </Link>
           </div>
 
